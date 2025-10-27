@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Inter:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Os Miseráveis</title>
+</head>
+
+<body>
+    <div class="container">
+        <div id="meuContainer" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 9999; pointer-events: none;"></div>
+        <div class="meuDelicia" id="meuDelicia"></div>
+        <div class="container__conteudo">
+            <div class="container__informacoes">
+                <img class="container__corrigifundo" id="coco">
+                <div class="container__arena" id="arena"></div>
+                <img class="container__imageArena" id="arenaImage">
+                <button class="container__cartaBienvenuV" onclick="cartaBienvenuDetalhes()" id="cartaBienvenuVisivel">Carta do Bienvenu</button>
+                <button class="container__cartaJevalianV" onclick="cartaJevalianDetalhes()" id="cartaJevalianVisivel">Carta do Jean Valjean</button>
+                <button class="container__cartaJavertV" onclick="cartaJavertDetalhes()" id="cartaJavertVisivel">Carta do Javert</button>
+                <button class="container__sozinho" onclick="sozinho()" id="sozinho">sozinho</button>
+                <button class="container__verCartas" onclick="verCartasEDetalhes()" id="verCartas">Ver cartas e detalhes</button>
+                <button class="container__jogo" onclick="modosDeJogo()" id="jogoEmSi">Jogar o jogo</button>
+                <button class="container__jogar" onclick="jogar()" id="jogar">Jogar</button>
+                <button class="botao__comecar" onclick="comecar()" id="comecar">começar</button>
+                <button class="container__botaoMC" onclick="menuCartasInGame()" id="botaoMC">Ultilizar Cartas</button>
+                <button class="botao__carta5" onclick="clicarCarta5()" id="Bcarta5"></button>
+                <button class="botao__carta4" onclick="clicarCarta4()" id="Bcarta4"></button>
+                <button class="botao__carta3" onclick="clicarCarta3()" id="Bcarta3"></button>
+                <button class="botao__carta2" onclick="clicarCarta2()" id="Bcarta2"></button>
+                <button class="botao__carta1" onclick="clicarCarta1()" id="Bcarta1"></button>
+                <button class="container__X" onclick="botaoX()" id="X"></button>
+                <div class="container__cartasNaMao" id="maozinha"></div>
+                <div class="container__pilhaDeDescarte" id="pilhaDeDescarte"></div>
+                <button class="container__XPequeno" onclick="botaoXPequeno()" id="XPequeno"></button>
+                <button class="container__baralho" onclick="comprarCarta()" id="baralho"></button>
+                <button class="container__pegar1" onclick="pegar('1')" id="pegar1">Pegar</button>
+                <button class="container__pegar2" onclick="pegar('2')" id="pegar2">Pegar</button>
+                <button class="container__pegar3" onclick="pegar('3')" id="pegar3">Pegar</button>
+                <button class="container__descartar5" onclick="descartar5()" id="descartar5">Descartar</button>
+                <button class="container__descartar4" onclick="descartar4()" id="descartar4">Descartar</button>
+                <button class="container__descartar3" onclick="descartar3()" id="descartar3">Descartar</button>
+                <button class="container__descartar2" onclick="descartar2()" id="descartar2">Descartar</button>
+                <button class="container__descartar1" onclick="descartar1()" id="descartar1">Descartar</button>
+                <button class="container__checarVitoria" onclick="checarVitoria()" id="checarVitoria"></button>
+                <div class="gradienteChao" id="gradienteCartas"></div>
+                <div class="container__texto">
+                    <div class="javertInformacoes" id="infoJa"></div>
+                    <div class="bienvenuInformacoes" id="infoB"></div>
+                    <div class="jevalianInformacoes" id="infoJe"></div>
+                    <h2 id="textoInicial">Trabalho de Ensino Religioso</h2>
+                </div>
+                <img class="container__titulaoMestre" src="./img/osMiseraveis.png" id="titulaoMestre">
+            </div>
+        </div>
+    </div>
+    <script src="app.js" defer></script>
+</body>
+
+</html>
